@@ -1,20 +1,20 @@
 {
-  "name": "pye57",
-  "package": "pye57",
-  "version": "1.0.0",
-  "title": "مكتبة pye57 — مكتبة pye57 للغة APL للغة APL",
-  "description": "مكتبة pye57 للغة APL. كلمات عربية للغة APL تلف حزمة pye57.",
-  "entry": "pye57_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pye57"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pye57"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pye57"
+ "name": "pye57",
+ "package": "pye57",
+ "version": "1.0.0",
+ "title": "مكتبة pye57 للغة APL",
+ "description": "مكتبة pye57 للغة APL. كلمات عربية للغة APL تلف حزمة pye57.",
+ "entry": "pye57_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pye57"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pye57"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pye57"
 }
